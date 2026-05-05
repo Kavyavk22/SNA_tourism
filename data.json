@@ -1,0 +1,211 @@
+{
+  "places": [
+    {
+      "id": 1,
+      "name": "Vivekananda Rock Memorial",
+      "lat": 8.0786,
+      "lon": 77.5500,
+      "category": "Historical",
+      "description": "A magnificent memorial built on a rock in the sea where Swami Vivekananda meditated in 1892. The rock stands as a symbol of spiritual awakening and national pride, offering stunning views of the confluence of three seas.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Vivekananda_Rock_Memorial.jpg/320px-Vivekananda_Rock_Memorial.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Thiruvalluvar Statue",
+      "lat": 8.0778,
+      "lon": 77.5506,
+      "category": "Historical",
+      "description": "A colossal 133-feet statue of the revered Tamil poet-philosopher Thiruvalluvar, symbolizing virtue (aram), wealth (porul), and love (inbam) — the three chapters of his epic work Thirukkural.",
+      "image": ""
+    },
+    {
+      "id": 3,
+      "name": "Kanyakumari Beach",
+      "lat": 8.0883,
+      "lon": 77.5385,
+      "category": "Nature",
+      "description": "The southernmost tip of the Indian subcontinent where the Arabian Sea, Bay of Bengal, and Indian Ocean converge. Renowned for spectacular sunrise and sunset views and unique multi-colored sand.",
+      "image": ""
+    },
+    {
+      "id": 4,
+      "name": "Kumari Amman Temple",
+      "lat": 8.0870,
+      "lon": 77.5380,
+      "category": "Temple",
+      "description": "One of the 108 Shakti Peethas, this ancient temple dedicated to Goddess Kanyakumari (Bhagavathi) is a major pilgrimage site and spiritual heart of the district, located at the very tip of India.",
+      "image": ""
+    },
+    {
+      "id": 5,
+      "name": "Gandhi Memorial Mandapam",
+      "lat": 8.0800,
+      "lon": 77.5460,
+      "category": "Historical",
+      "description": "A memorial designed so that sunlight falls on the exact spot where Mahatma Gandhi's ashes were kept before immersion on his birth anniversary. The architecture blends Orissan and South Indian styles.",
+      "image": ""
+    },
+    {
+      "id": 6,
+      "name": "Our Lady of Ransom Church",
+      "lat": 8.0853,
+      "lon": 77.5390,
+      "category": "Heritage",
+      "description": "A beautiful Gothic-style Roman Catholic church that stands as a symbol of religious harmony. Built on the seashore, it is one of the major pilgrim centres in South India attracting thousands of devotees.",
+      "image": ""
+    },
+    {
+      "id": 7,
+      "name": "Vattakottai Fort",
+      "lat": 8.1370,
+      "lon": 77.5660,
+      "category": "Historical",
+      "description": "An 18th-century coastal fort built by the Travancore kingdom to guard against sea invasions. Located at the confluence of the sea and Kottar River, it offers breathtaking panoramic ocean views.",
+      "image": ""
+    },
+    {
+      "id": 8,
+      "name": "Padmanabhapuram Palace",
+      "lat": 8.2500,
+      "lon": 77.3300,
+      "category": "Heritage",
+      "description": "The largest wooden palace complex in Asia, dating back to 1601 AD. It showcases exquisite Kerala-style architecture with intricately carved wooden ceilings, granite floors, and antique murals depicting royal heritage.",
+      "image": ""
+    },
+    {
+      "id": 9,
+      "name": "Thirparappu Waterfalls",
+      "lat": 8.3930,
+      "lon": 77.3020,
+      "category": "Nature",
+      "description": "A stunning 50-feet waterfall on the Kodayar River surrounded by lush greenery. A popular picnic destination with a natural pool at its base and a temple dedicated to Lord Shiva nearby.",
+      "image": ""
+    },
+    {
+      "id": 10,
+      "name": "Mathur Aqueduct",
+      "lat": 8.3170,
+      "lon": 77.2820,
+      "category": "Historical",
+      "description": "One of the longest aqueducts in Asia at 1,134 meters in length and 115 feet high. Built in 1966 to carry water across the Pahrali River valley, it is an engineering marvel amidst scenic countryside.",
+      "image": ""
+    },
+    {
+      "id": 11,
+      "name": "Suchindram Thanumalayan Temple",
+      "lat": 8.1540,
+      "lon": 77.4670,
+      "category": "Temple",
+      "description": "A unique 17th-century temple dedicated simultaneously to the Hindu Trinity — Shiva (Thanu), Vishnu (Mala), and Brahma (Ayan). Famous for its 22-foot musical pillars and massive monolithic Anjaneya statue.",
+      "image": ""
+    },
+    {
+      "id": 12,
+      "name": "Sothavilai Beach",
+      "lat": 8.1530,
+      "lon": 77.4810,
+      "category": "Nature",
+      "description": "A serene, uncrowded beach known for its pristine golden sands, clear blue waters, and peaceful atmosphere. Ideal for nature lovers seeking a tranquil escape away from tourist crowds.",
+      "image": ""
+    },
+    {
+      "id": 13,
+      "name": "Kanyakumari Lighthouse",
+      "lat": 8.0780,
+      "lon": 77.5505,
+      "category": "Historical",
+      "description": "Built in 1983, this lighthouse stands 36 meters tall and offers a 360-degree panoramic view of the sea, Vivekananda Rock, Thiruvalluvar Statue, and the town. An unmissable vantage point.",
+      "image": ""
+    },
+    {
+      "id": 14,
+      "name": "Wax Museum",
+      "lat": 8.0785,
+      "lon": 77.5480,
+      "category": "Education",
+      "description": "An educational attraction displaying life-like wax statues of Indian freedom fighters, spiritual leaders, scientists, and other notable personalities, making history tangible for visitors of all ages.",
+      "image": ""
+    },
+    {
+      "id": 15,
+      "name": "Tsunami Memorial Park",
+      "lat": 8.0795,
+      "lon": 77.5475,
+      "category": "Historical",
+      "description": "A solemn memorial dedicated to the victims of the devastating 2004 Indian Ocean Tsunami. A boat mounted on a pedestal serves as a haunting reminder of the catastrophic event that claimed thousands of lives.",
+      "image": ""
+    },
+    {
+      "id": 16,
+      "name": "Nagaraja Temple Nagercoil",
+      "lat": 8.1783,
+      "lon": 77.4327,
+      "category": "Temple",
+      "description": "The most prominent snake temple in South India, dedicated to the serpent deity Nagaraja. Thousands of snake idols fill its premises, and it is the spiritual center of Nagercoil city.",
+      "image": ""
+    },
+    {
+      "id": 17,
+      "name": "Muttom Beach",
+      "lat": 8.1619,
+      "lon": 77.6131,
+      "category": "Nature",
+      "description": "A picturesque beach on the eastern coast known for its dramatic rocky landscape, lighthouse, and clear turquoise waters. One of the few beaches in Kerala/Tamil Nadu border offering a distinct coastal charm.",
+      "image": ""
+    },
+    {
+      "id": 18,
+      "name": "Krishnapuram Palace",
+      "lat": 8.0697,
+      "lon": 76.8608,
+      "category": "Heritage",
+      "description": "An 18th-century palace built in the Kerala style of architecture, housing a remarkable mural depicting the Gajendra Moksham (one of the largest murals in Kerala). Now a government museum.",
+      "image": ""
+    },
+    {
+      "id": 19,
+      "name": "Pechiparai Dam",
+      "lat": 8.3961,
+      "lon": 77.2642,
+      "category": "Nature",
+      "description": "A scenic reservoir built across the Kodayar River amidst dense forest and hills. A popular picnic spot offering boating facilities, birdwatching, and stunning views of the Western Ghats.",
+      "image": ""
+    },
+    {
+      "id": 20,
+      "name": "Courtallam Falls (Kutralam)",
+      "lat": 8.9300,
+      "lon": 77.2700,
+      "category": "Nature",
+      "description": "Known as the 'Spa of South India', Courtallam has nine waterfalls with medicinal properties. Surrounded by the Western Ghats, it is one of the most visited natural attractions in Tamil Nadu.",
+      "image": ""
+    },
+    {
+      "id": 21,
+      "name": "Bay of Bengal Sunrise Point",
+      "lat": 8.0760,
+      "lon": 77.5515,
+      "category": "Nature",
+      "description": "The prime spot at the southern tip of India to witness the spectacular sunrise over the Bay of Bengal — one of the few places in the world where you can see both sunrise and sunset over the sea.",
+      "image": ""
+    },
+    {
+      "id": 22,
+      "name": "St. Xavier's Church Kottar",
+      "lat": 8.1700,
+      "lon": 77.4333,
+      "category": "Heritage",
+      "description": "A historical Portuguese-era church dedicated to St. Francis Xavier, one of the oldest churches in the region. It holds great religious significance and architectural heritage value.",
+      "image": ""
+    },
+    {
+      "id": 23,
+      "name": "Chitharal Rock-cut Temple",
+      "lat": 8.2700,
+      "lon": 77.3600,
+      "category": "Heritage",
+      "description": "An ancient Jain cave complex with rock-cut sculptures dating back to the 9th century. The site features beautifully carved Jain Tirthankaras and is an important historical and archaeological monument.",
+      "image": ""
+    }
+  ]
+}

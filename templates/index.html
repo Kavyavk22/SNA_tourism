@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanyakumari Smart Tourism | SNA Explorer</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- App styles -->
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<!-- ── Loading screen ──────────────────────────────────────────────────── -->
+<div id="loading">
+  <div class="loader-ring"></div>
+  <p>Mapping Kanyakumari…</p>
+</div>
+
+<!-- ── Toast ──────────────────────────────────────────────────────────── -->
+<div id="toast"></div>
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     APP SHELL
+     ══════════════════════════════════════════════════════════════════════ -->
+<div id="app">
+
+  <!-- ── SIDEBAR ─────────────────────────────────────────────────────── -->
+  <aside id="sidebar">
+
+    <!-- Logo -->
+    <div class="logo-area">
+      <h1>🌊 Kanyakumari<br>Smart Tourism</h1>
+      <p>Social Network Analysis Explorer</p>
+      <div class="logo-wave">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="sidebar-body">
+
+      <!-- Search -->
+      <div class="search-wrap">
+        <input type="text" id="search-input" placeholder="Search places…" autocomplete="off" />
+        <span class="search-icon">🔍</span>
+      </div>
+
+      <!-- Category filter -->
+      <p class="section-label">Filter by Category</p>
+      <div class="cat-filters" id="cat-filters"></div>
+
+      <!-- Place list -->
+      <p class="section-label">Tourist Places</p>
+      <div id="place-list"></div>
+
+      <!-- Route planner -->
+      <div style="margin-top:18px">
+        <div class="route-box">
+          <h3>🗺 Smart Route Planner</h3>
+          <select id="route-src">
+            <option value="">— Start Point —</option>
+          </select>
+          <select id="route-dst">
+            <option value="">— End Point —</option>
+          </select>
+          <button class="btn-primary" id="btn-find-route">Find Shortest Path</button>
+          <button class="btn-secondary" id="btn-clear-route">Clear Route</button>
+          <div id="route-result"></div>
+        </div>
+      </div>
+
+    </div><!-- /sidebar-body -->
+  </aside>
+
+  <!-- ── MAP CONTAINER ───────────────────────────────────────────────── -->
+  <div id="map-container">
+
+    <!-- Map toolbar -->
+    <div class="map-controls">
+      <button class="map-ctrl-btn active" id="btn-edges">Network Edges</button>
+      <button class="map-ctrl-btn" id="btn-analytics">📊 Analytics</button>
+    </div>
+
+    <div id="map"></div>
+
+    <!-- ── ANALYTICS OVERLAY ─────────────────────────────────────────── -->
+    <div id="analytics-panel">
+      <div class="analytics-header">
+        <h2>📊 Network Analytics Dashboard</h2>
+        <button class="analytics-close" id="analytics-close">✕ Close</button>
+      </div>
+
+      <!-- Chart cards -->
+      <div class="analytics-grid">
+
+        <div class="analytics-card">
+          <h3>Degree Centrality</h3>
+          <canvas id="chart-degree" class="chart"></canvas>
+        </div>
+
+        <div class="analytics-card">
+          <h3>Betweenness Centrality</h3>
+          <canvas id="chart-betweenness" class="chart"></canvas>
+        </div>
+
+        <div class="analytics-card full">
+          <h3>Closeness Centrality</h3>
+          <canvas id="chart-closeness" class="chart"></canvas>
+        </div>
+
+      </div><!-- /analytics-grid -->
+
+      <!-- Insight cards -->
+      <div class="insight-cards">
+        <div class="insight-card top3">
+          <h3 class="top3">🏆 Top 3 Must-Visit Places</h3>
+          <div id="top3-list"></div>
+          <p style="font-size:.7rem;color:#6d8cad;margin-top:10px">Ranked by composite centrality score (degree + betweenness + closeness)</p>
+        </div>
+        <div class="insight-card gems">
+          <h3 class="gems">💎 Hidden Gems</h3>
+          <div id="gems-list"></div>
+          <p style="font-size:.7rem;color:#6d8cad;margin-top:10px">Low-centrality places — serene, less-visited spots worth exploring</p>
+        </div>
+      </div>
+
+    </div><!-- /analytics-panel -->
+
+  </div><!-- /map-container -->
+
+  <!-- ── DETAIL PANEL ────────────────────────────────────────────────── -->
+  <aside id="detail-panel">
+
+    <div class="detail-header">
+      <button class="detail-close" id="detail-close">✕</button>
+      <div id="dp-cat" class="detail-cat-badge">Category</div>
+      <div id="dp-name" class="detail-name">Place Name</div>
+      <div id="dp-desc" class="detail-desc">Description goes here.</div>
+    </div>
+
+    <!-- Centrality -->
+    <div class="detail-section">
+      <h4>Network Centrality</h4>
+
+      <div class="cent-row">
+        <div class="cent-label">
+          <span>Degree Centrality</span>
+          <span class="cent-val" id="val-degree">—</span>
+        </div>
+        <div class="cent-bar-bg">
+          <div class="cent-bar-fill" id="bar-degree" style="width:0%;background:#64b5f6"></div>
+        </div>
+      </div>
+
+      <div class="cent-row">
+        <div class="cent-label">
+          <span>Betweenness Centrality</span>
+          <span class="cent-val" id="val-betweenness">—</span>
+        </div>
+        <div class="cent-bar-bg">
+          <div class="cent-bar-fill" id="bar-betweenness" style="width:0%;background:#ffb347"></div>
+        </div>
+      </div>
+
+      <div class="cent-row">
+        <div class="cent-label">
+          <span>Closeness Centrality</span>
+          <span class="cent-val" id="val-closeness">—</span>
+        </div>
+        <div class="cent-bar-bg">
+          <div class="cent-bar-fill" id="bar-closeness" style="width:0%;background:#4caf7d"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nearby places -->
+    <div class="detail-section">
+      <h4>Connected Nearby Places</h4>
+      <div id="dp-neighbors"></div>
+    </div>
+
+    <!-- Coord info -->
+    <div class="detail-section" style="font-size:.75rem;color:var(--text-muted)">
+      <h4>Location Info</h4>
+      <p id="dp-coords" style="margin-top:6px">Kanyakumari District, Tamil Nadu, India</p>
+    </div>
+
+  </aside>
+
+</div><!-- /app -->
+
+<script src="/static/script.js"></script>
+</body>
+</html>
